@@ -1,5 +1,16 @@
-# Ignore environment files
-venv/
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
 .env
-.env.local
-*.env
+backend/venv/
+venv/
+# VSCode
+.vscode/
+# Node / frontend
+node_modules/
+dist/
+build/
+# OS
+.DS_Store
+Thumbs.db
